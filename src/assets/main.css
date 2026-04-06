@@ -1,0 +1,9 @@
+@import './base.css';
+
+#app {
+  max-width: 100%;
+  padding:0px;
+  font-weight: normal;
+
+}
+
